@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comando-library.github.io/sitemap.xml
