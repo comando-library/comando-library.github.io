@@ -1,0 +1,65 @@
+/* كوماندو service worker — version ee1b30acd7 */
+const V = 'ee1b30acd7';
+const CORE = ["index.html", "index-en.html", "repair.html", "repair-en.html", "offline.html", "cairo-arabic.woff2", "cairo-latin.woff2", "books.jpg", "notebooks.jpg", "stationery.jpg", "repair.jpg", "delivery.jpg", "og.jpg", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil((async () => {
+    const c = await caches.open(V);
+    await Promise.all(CORE.map((u) => c.add(new Request(u, {cache: 'reload'})).catch(() => {})));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter((k) => k !== V).map((k) => caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+
+function offlineFallback() {
+  return caches.match('offline.html', {cacheName: V});
+}
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  // الصفحات: الشبكة أولًا حتى ما تخدمش نسخة قديمة لحد متصل
+  if (req.mode === 'navigate') {
+    e.respondWith((async () => {
+      try {
+        const fresh = await Promise.race([
+          fetch(req),
+          new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 4000)),
+        ]);
+        const c = await caches.open(V);
+        c.put(req, fresh.clone()).catch(() => {});
+        return fresh;
+      } catch (_) {
+        const hit = await caches.match(req, {cacheName: V});
+        return hit || (await offlineFallback()) || new Response('', {status: 503});
+      }
+    })());
+    return;
+  }
+
+  // الملفات الثابتة: الكاش أولًا
+  e.respondWith((async () => {
+    const hit = await caches.match(req, {cacheName: V});
+    if (hit) return hit;
+    try {
+      const res = await fetch(req);
+      if (res && res.ok) {
+        const c = await caches.open(V);
+        c.put(req, res.clone()).catch(() => {});
+      }
+      return res;
+    } catch (_) {
+      return (await offlineFallback()) || new Response('', {status: 503});
+    }
+  })());
+});
