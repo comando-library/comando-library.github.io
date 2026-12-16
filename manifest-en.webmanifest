@@ -1,0 +1,43 @@
+{
+ "name": "Command — bookshop, school supplies & repair",
+ "short_name": "Command",
+ "description": "Bookshop, school supplies and computer repair on Abu Hurayra St., opposite Al-Ateeq Mosque. Open daily 7 AM to 10 PM. Delivery available.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "./index-en.html",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#06090e",
+ "theme_color": "#06090e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Computer & laptop repair",
+   "url": "./repair-en.html"
+  },
+  {
+   "name": "WhatsApp",
+   "url": "./index-en.html#contact"
+  }
+ ]
+}
