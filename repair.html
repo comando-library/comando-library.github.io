@@ -333,6 +333,34 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
   .cards-3{grid-template-columns:1fr}
 }
 
+/* ---------- صور المحتوى (ستوك مرخّص، محلية) ---------- */
+.card{overflow:hidden}
+.card-img{display:block;width:calc(100% + 44px);height:150px;object-fit:cover;margin:-26px -22px 18px;
+  border-bottom:1px solid var(--line);filter:saturate(.94) contrast(1.02)}
+.img-note{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.7}
+.widefig{margin:0 0 clamp(26px,4vw,42px);border:1px solid var(--line);border-radius:var(--r-lg);
+  overflow:hidden;background:var(--panel)}
+.widefig img{display:block;width:100%;height:clamp(190px,32vw,330px);object-fit:cover}
+.widefig figcaption{padding:12px 18px;font-size:13.5px;color:var(--muted)}
+
+/* ---------- باند التوصيل ---------- */
+.deliv{display:grid;grid-template-columns:.95fr 1.05fr;align-items:stretch;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.deliv-fig{margin:0;line-height:0}
+.deliv-fig img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover}
+.deliv-txt{padding:clamp(24px,3.4vw,40px);display:flex;flex-direction:column;justify-content:center}
+.deliv-txt h2{margin-top:12px}
+.deliv-txt p{color:var(--text-2);margin-top:14px;font-size:16.5px;line-height:1.85}
+.deliv-txt .cta{margin-top:24px}
+
+@media (max-width:1000px){
+  .deliv{grid-template-columns:1fr}
+  .deliv-fig img{min-height:0;height:210px}
+}
+@media (max-width:640px){
+  .card-img{height:170px}
+}
+
 </style>
 </head>
 <body>
@@ -424,6 +452,11 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
 </div>
 
 <hr class="divider">
+
+<figure class="widefig">
+  <img src="repair.jpg" alt="صيانة لابتوب على طاولة العمل" width="720" height="540">
+  <figcaption>الصورة توضيحية لنوع الشغل اللي بنعمله، مش صورة المحل.</figcaption>
+</figure>
 
 <section id="fixes">
   <div class="wrap">
