@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command | Books, school supplies & computer repair</title>
+<meta name="description" content="Command: books, notebooks and exercise books, desk supplies, and computer and laptop repair. Abu Hurayra Street, opposite Al-Ateeq Mosque. Open daily 7 AM to 10 PM. Phone and WhatsApp: 01006801414">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233b82f6'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 18.5A5.5 5.5 0 0 1 23.5 13H46v30H23.5A5.5 5.5 0 0 0 18 48.5z'/%3E%3Cpath d='M18 48.5A5.5 5.5 0 0 1 23.5 43H46v6H23.5A5.5 5.5 0 0 1 18 48.5z'/%3E%3C/g%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="Command">
+<meta property="og:title" content="Command | Books, school supplies & computer repair">
+<meta property="og:description" content="Books, notebooks and exercise books, desk supplies, and computer and laptop repair. Abu Hurayra Street, opposite Al-Ateeq Mosque. Open daily 7 AM to 10 PM.">
+<meta property="og:url" content="https://comando-library.github.io/">
+<meta property="og:image" content="https://comando-library.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Command - bookshop, school supplies and computer repair">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* ===== كوماندو — نظام التصميم ===== */
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 700;font-display:swap;
+  src:url('cairo-arabic.woff2') format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 700;font-display:swap;
+  src:url('cairo-latin.woff2') format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+
+:root{
+  --bg:#06090e;
+  --bg-2:#0a0f16;
+  --panel:#0d141d;
+  --panel-2:#111a25;
+  --line:rgba(255,255,255,.09);
+  --line-2:rgba(255,255,255,.17);
+  --text:#f3f7fc;
+  --text-2:#c3d0e0;
+  --muted:#8b9cb3;
+  --blue:#3b82f6;
+  --blue-2:#6aa8ff;
+  --blue-soft:rgba(59,130,246,.12);
+  --green:#1ebe5d;
+  --r:18px;
+  --r-lg:26px;
+  --shadow:0 30px 70px -50px rgba(80,150,255,.85);
+  --max:1140px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:'Cairo','Segoe UI',Tahoma,system-ui,sans-serif;
+  font-size:17px;line-height:1.8;font-weight:400;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  background-image:
+    radial-gradient(70% 46% at 82% -6%,rgba(59,130,246,.20),transparent 62%),
+    radial-gradient(46% 34% at 6% 4%,rgba(59,130,246,.07),transparent 70%);
+  background-repeat:no-repeat;
+}
+img,svg{max-width:100%}
+a{color:inherit}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.24;letter-spacing:-.02em}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline:2px solid var(--blue-2);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-inline:24px}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:var(--blue);color:#fff;padding:10px 16px;border-radius:10px;z-index:99}
+.skip:focus{inset-inline-start:16px}
+
+/* ---------- شريط علوي ---------- */
+.topbar{background:#04070b;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:42px;flex-wrap:wrap}
+.topbar .tb-item{display:inline-flex;align-items:center;gap:7px;font-weight:400}
+.topbar svg{width:15px;height:15px;color:var(--blue-2);flex:none}
+.topbar a{text-decoration:none;color:var(--text-2);font-weight:700;direction:ltr}
+.topbar a:hover{color:var(--blue-2)}
+
+/* ---------- الهيدر ---------- */
+header.site{position:sticky;top:0;z-index:40;background:rgba(6,9,14,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;flex:none;
+  background:linear-gradient(150deg,#4f95ff,#1e5fd0);box-shadow:0 12px 26px -14px rgba(59,130,246,.95)}
+.mark svg{width:23px;height:23px}
+.brand-txt{display:flex;flex-direction:column;line-height:1.35}
+.brand-name{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.brand-sub{font-size:11.5px;font-weight:400;color:var(--muted);letter-spacing:.01em}
+nav.main{display:flex;align-items:center;gap:26px;font-size:15px}
+nav.main a{text-decoration:none;color:var(--text-2);font-weight:400;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav.main a:hover{color:#fff;border-color:var(--blue)}
+nav.main a[aria-current="page"]{color:#fff;border-color:var(--blue)}
+.hdr-cta{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:15px;
+  padding:11px 18px;border-radius:999px;background:linear-gradient(150deg,#4f95ff,#2168e0);color:#fff;flex:none;
+  box-shadow:0 14px 30px -18px rgba(59,130,246,.95)}
+.hdr-cta:hover{background:linear-gradient(150deg,#5fa0ff,#2a74ef)}
+.hdr-cta svg{width:17px;height:17px}
+
+/* ---------- أزرار ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;
+  font-weight:700;font-size:16px;padding:15px 26px;border-radius:999px;border:1px solid transparent;
+  transition:background .15s,border-color .15s,transform .12s}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:linear-gradient(150deg,#4f95ff,#2168e0);color:#fff;box-shadow:0 18px 36px -20px rgba(59,130,246,1)}
+.btn-primary:hover{background:linear-gradient(150deg,#5fa0ff,#2a74ef)}
+.btn-ghost{color:var(--text);border-color:var(--line-2);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--blue);background:var(--blue-soft)}
+.btn-sm{padding:10px 16px;font-size:14.5px}
+.btn-block{width:100%}
+
+/* ---------- هيرو ---------- */
+.hero{padding:clamp(44px,6vw,84px) 0 clamp(40px,5vw,64px)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,64px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;color:var(--blue-2);letter-spacing:.06em}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--blue);opacity:.7}
+h1{font-size:clamp(33px,4.6vw,58px);margin-top:18px;line-height:1.12}
+h1 em{font-style:normal;display:block;color:var(--blue-2)}
+.lead{margin-top:20px;font-size:clamp(16.5px,1.5vw,18.5px);color:var(--text-2);max-width:38ch;line-height:1.8}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-micro{display:flex;align-items:center;gap:8px;margin-top:20px;color:var(--muted);font-size:14.5px}
+.hero-micro svg{width:16px;height:16px;color:var(--blue-2);flex:none}
+
+/* بطاقة المحل */
+.shopcard{background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);
+  border-radius:var(--r-lg);padding:8px;box-shadow:var(--shadow)}
+.shopcard-h{display:flex;align-items:center;gap:9px;padding:14px 16px 8px;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.pip{width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(59,130,246,.16)}
+.shopcard ul li{display:grid;grid-template-columns:38px 1fr;gap:13px;align-items:start;padding:15px 16px;border-top:1px solid var(--line)}
+.shopcard ul li:first-child{border-top:0}
+.ri{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:var(--blue-2);
+  background:var(--blue-soft);border:1px solid rgba(59,130,246,.2)}
+.ri svg{width:19px;height:19px}
+.shopcard b{display:block;font-size:12.5px;font-weight:400;color:var(--muted);line-height:1.6}
+.shopcard span.v{display:block;font-size:16px;font-weight:700;color:var(--text);line-height:1.6}
+.shopcard a.v{text-decoration:none;border-bottom:1px solid rgba(106,168,255,.4)}
+.shopcard a.v:hover{color:var(--blue-2)}
+.shopcard .card-cta{padding:10px 10px 6px}
+
+/* ---------- أقسام ---------- */
+section{padding:clamp(52px,7vw,92px) 0}
+.sec-head{max-width:62ch;margin-bottom:clamp(28px,4vw,44px)}
+h2{font-size:clamp(25px,3.3vw,40px);margin-top:14px}
+.sec-head p{color:var(--muted);font-size:16.5px;margin-top:12px;line-height:1.85}
+.divider{height:1px;background:var(--line);border:0;margin:0}
+
+/* خدمات */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 22px;transition:border-color .18s,transform .18s,background .18s}
+.card:hover{border-color:var(--line-2);transform:translateY(-3px);background:var(--panel-2)}
+.card .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;
+  background:var(--blue-soft);color:var(--blue-2);border:1px solid rgba(59,130,246,.22)}
+.card .ico svg{width:23px;height:23px}
+.card h3{font-size:19px;margin-bottom:7px}
+.card p{color:var(--muted);font-size:15px;line-height:1.75;flex:1}
+.card .more{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-size:14.5px;font-weight:700;
+  color:var(--blue-2);text-decoration:none}
+.card .more svg{width:15px;height:15px;transition:transform .18s}
+.card .more:hover svg{transform:translateX(-3px)}
+.card .price{margin-top:12px;font-size:14px;font-weight:700;color:var(--text)}
+
+/* باند الصيانة */
+.repair{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--r-lg);
+  background:linear-gradient(120deg,#101b28 0%,#0b1420 55%,#0c1a2c 100%);padding:clamp(28px,4vw,52px)}
+.repair::before{content:"";position:absolute;inset-inline-end:-120px;top:-140px;width:460px;height:460px;
+  background:radial-gradient(circle,rgba(59,130,246,.26),transparent 66%);pointer-events:none}
+.repair-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,44px);align-items:center}
+.repair h2{margin-top:12px}
+.repair p{color:var(--text-2);margin-top:14px;font-size:16.5px;max-width:46ch;line-height:1.85}
+.fixlist{margin-top:22px;display:grid;gap:10px}
+.fixlist li{display:flex;align-items:flex-start;gap:10px;font-size:15.5px;color:var(--text-2)}
+.fixlist svg{width:18px;height:18px;flex:none;margin-top:5px;color:var(--blue-2)}
+.repair .cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.art{display:grid;place-items:center;color:var(--blue-2);filter:drop-shadow(0 24px 44px rgba(59,130,246,.28))}
+.art svg{width:100%;max-width:280px;height:auto}
+
+/* ليه كوماندو */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--panel)}
+.why > div{padding:clamp(22px,3vw,34px);border-inline-start:1px solid var(--line)}
+.why > div:first-child{border-inline-start:0}
+.why h3{font-size:18px;margin-bottom:8px;display:flex;align-items:center;gap:9px}
+.why h3 svg{width:18px;height:18px;color:var(--blue-2);flex:none}
+.why p{color:var(--muted);font-size:15px;line-height:1.8}
+
+/* الموقع */
+.visit{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+.vcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(24px,3vw,34px);display:flex;flex-direction:column}
+.vcard .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;
+  background:var(--blue-soft);color:var(--blue-2);border:1px solid rgba(59,130,246,.22)}
+.vcard .ico svg{width:22px;height:22px}
+.vcard h3{font-size:19px;margin-bottom:10px}
+.vcard p{color:var(--text-2);font-size:16.5px;line-height:1.85}
+.vcard .note{color:var(--muted);font-size:14.5px;margin-top:12px}
+.vcard .cta{margin-top:auto;padding-top:22px}
+.hoursbig{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:clamp(22px,2.6vw,30px);font-weight:700;letter-spacing:-.01em;color:#fff;margin-bottom:4px}
+.hoursbig small{font-size:15px;font-weight:400;color:var(--muted)}
+.hoursnote{color:var(--muted);font-size:14.5px;margin-top:10px}
+.map-slot{margin-top:20px;border:1px solid var(--line-2);border-radius:14px;background:rgba(255,255,255,.03);
+  padding:18px;display:flex;align-items:center;gap:13px;color:var(--text-2);font-size:15px;font-weight:700;
+  text-decoration:none;transition:border-color .15s,background .15s}
+.map-slot:hover{border-color:var(--blue);background:var(--blue-soft)}
+.map-slot svg{width:22px;height:22px;color:var(--blue-2);flex:none}
+.map-slot .ms-txt{flex:1}
+.map-slot .ms-txt em{display:block;font-style:normal;font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.map-slot .arrow{width:16px;height:16px;color:var(--muted)}
+
+/* أسئلة */
+.faq{display:grid;gap:10px;max-width:820px}
+details.q{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+details.q[open]{border-color:var(--line-2);background:var(--panel-2)}
+details.q summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;font-size:16.5px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";font-size:22px;font-weight:400;color:var(--blue-2);line-height:1}
+details.q[open] summary::after{content:"–"}
+details.q p{padding:0 0 18px;color:var(--text-2);font-size:15.5px;line-height:1.85}
+
+/* تواصل */
+.contact{background:linear-gradient(150deg,#12253d,#0a1119 72%);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(34px,5vw,58px);text-align:center;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset-inline-start:50%;top:-160px;width:560px;height:340px;transform:translateX(50%);
+  background:radial-gradient(circle,rgba(59,130,246,.26),transparent 66%);pointer-events:none}
+.contact > *{position:relative}
+.contact h2{margin-top:0}
+.contact p{color:var(--muted);margin-top:12px;font-size:16px}
+.phone-big{display:inline-flex;align-items:center;gap:12px;direction:ltr;text-decoration:none;color:#fff;
+  font-size:clamp(27px,4vw,42px);font-weight:700;letter-spacing:.01em;margin-top:18px}
+.phone-big svg{width:26px;height:26px;color:var(--blue-2)}
+.phone-big:hover{color:var(--blue-2)}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+
+/* فوتر */
+footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px;color:var(--muted);font-size:14.5px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot-grid h4{font-size:13px;font-weight:700;color:var(--text-2);letter-spacing:.04em;margin-bottom:12px}
+.foot-grid a{display:block;text-decoration:none;color:var(--muted);padding:4px 0}
+.foot-grid a:hover{color:var(--blue-2)}
+.foot-brand .brand{margin-bottom:12px}
+.foot-brand p{color:var(--muted);font-size:14px;line-height:1.8;max-width:30ch}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  border-top:1px solid var(--line);margin-top:34px;padding-top:20px;font-size:13.5px}
+.foot-bottom .tel{direction:ltr;font-weight:700;color:var(--text-2);text-decoration:none}
+
+/* شريط الموبايل الثابت */
+.mobilebar{display:none}
+@media (max-width:860px){
+  .mobilebar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:60;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(6,9,14,.92);backdrop-filter:blur(14px);
+    border-top:1px solid var(--line)}
+  .mobilebar a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;
+    padding:13px 10px;border-radius:14px}
+  .mobilebar .call{background:rgba(255,255,255,.06);border:1px solid var(--line-2);color:var(--text)}
+  .mobilebar .wa{background:var(--green);color:#04220f}
+  .mobilebar svg{width:18px;height:18px}
+  body{padding-bottom:84px}
+}
+
+/* ---------- موبايل ---------- */
+@media (max-width:1000px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .lead{max-width:none}
+  .repair-grid{grid-template-columns:1fr;gap:28px}
+  .art{order:-1}
+  .art svg{max-width:200px}
+  .why{grid-template-columns:1fr}
+  .why > div{border-inline-start:0;border-top:1px solid var(--line)}
+  .why > div:first-child{border-top:0}
+  .visit{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  nav.main{display:none}
+  .hdr{min-height:64px}
+  .hdr-cta span{display:none}
+  .hdr-cta{padding:11px 13px}
+  .topbar .tb-item.addr{display:none}
+  .cards{grid-template-columns:1fr}
+  .card{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:center;padding:20px}
+  .card .ico{margin:0;grid-row:span 3}
+  .card h3{margin:0}
+  .card p{grid-column:2}
+  .card .more{grid-column:2;margin-top:8px}
+  .card .price{grid-column:2;margin-top:6px}
+  h1{font-size:clamp(29px,7.4vw,38px)}
+  section{padding:clamp(40px,7vw,56px) 0}
+  .shopcard ul li{padding:13px 12px;grid-template-columns:34px 1fr;gap:11px}
+  .ri{width:34px;height:34px}
+  .foot-grid{grid-template-columns:1fr;gap:22px}
+  .brand-sub{display:none}
+  .hero .cta{gap:10px}
+  .hero .cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+
+/* ---------- شبكة ٣ أعمدة ---------- */
+.cards-3{grid-template-columns:repeat(3,1fr)}
+
+/* ---------- خطوات ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px}
+.step .num{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;margin-bottom:16px;
+  font-size:16px;font-weight:700;color:var(--blue-2);background:var(--blue-soft);border:1px solid rgba(59,130,246,.22)}
+.step h3{font-size:18px;margin-bottom:7px}
+.step p{color:var(--muted);font-size:15px;line-height:1.8}
+
+/* ---------- صور المحل (جاهزة لما توصل الصور) ---------- */
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.photos figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.photos img{display:block;width:100%;height:230px;object-fit:cover}
+.photos figcaption{padding:12px 16px;font-size:14px;font-weight:700;color:var(--muted)}
+
+/* ---------- سطر التوصيل (مخفي لحد ما يتقرر) ---------- */
+.delivery{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);
+  border-radius:14px;padding:16px 20px;margin-top:16px;font-size:15px;color:var(--text-2)}
+.delivery svg{width:20px;height:20px;color:var(--blue-2);flex:none}
+
+@media (max-width:1000px){
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .photos{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .cards-3{grid-template-columns:1fr}
+}
+
+/* ---------- صور المحتوى (ستوك مرخّص، محلية) ---------- */
+.card{overflow:hidden}
+.card{padding:0}
+.card-body{padding:26px 22px;display:flex;flex-direction:column;flex:1}
+.card-img{display:block;width:100%;height:162px;object-fit:cover;border-bottom:1px solid var(--line);filter:saturate(.94) contrast(1.02)}
+.img-note{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.7}
+.widefig{margin:0 0 clamp(26px,4vw,42px);border:1px solid var(--line);border-radius:var(--r-lg);
+  overflow:hidden;background:var(--panel)}
+.widefig img{display:block;width:100%;height:clamp(190px,32vw,330px);object-fit:cover}
+.widefig figcaption{padding:12px 18px;font-size:13.5px;color:var(--muted)}
+
+/* ---------- باند التوصيل ---------- */
+.deliv{display:grid;grid-template-columns:.95fr 1.05fr;align-items:stretch;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.deliv-fig{margin:0;line-height:0}
+.deliv-fig img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover}
+.deliv-txt{padding:clamp(24px,3.4vw,40px);display:flex;flex-direction:column;justify-content:center}
+.deliv-txt h2{margin-top:12px}
+.deliv-txt p{color:var(--text-2);margin-top:14px;font-size:16.5px;line-height:1.85}
+.deliv-txt .cta{margin-top:24px}
+
+@media (max-width:1000px){
+  .deliv{grid-template-columns:1fr}
+  .deliv-fig img{min-height:0;height:210px}
+}
+@media (max-width:640px){
+  .card-img{height:180px}
+  .card-body{padding:22px 20px}
+}
+
+/* موبايل: صورة الكارت فوق، والأيقونة جانب النص */
+@media (max-width:760px){
+  .card{padding:0;display:grid;grid-template-columns:1fr}
+  .card-img{grid-column:1/-1;height:180px;border-radius:0}
+  .card-body{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:center;padding:20px}
+  .card-body .ico{margin:0;grid-row:span 3}
+  .card-body h3{margin:0}
+  .card-body p{grid-column:2}
+  .card-body .more{grid-column:2;margin-top:8px}
+}
+
+/* ---------- النسخة الفاتحة ---------- */
+html.light{
+  --bg:#f7f3ea;--bg-2:#efe8db;--panel:#fffdf8;--panel-2:#fffdfa;
+  --line:rgba(23,32,43,.11);--line-2:rgba(23,32,43,.20);
+  --text:#16202b;--text-2:#3a4553;--muted:#66707d;
+  --blue:#1f5fd0;--blue-2:#1a56bd;--blue-soft:rgba(31,95,208,.09);
+  --green:#178a4a;--shadow:0 26px 60px -46px rgba(31,95,208,.55)}
+html.light body{background-image:
+  radial-gradient(70% 46% at 82% -6%,rgba(31,95,208,.10),transparent 62%),
+  radial-gradient(46% 34% at 6% 4%,rgba(31,95,208,.05),transparent 70%)}
+html.light .topbar{background:#efe8db}
+html.light header.site{background:rgba(247,243,234,.90)}
+html.light nav.main a:hover,html.light nav.main a[aria-current="page"]{color:#0d1722}
+html.light .hoursbig,html.light .phone-big{color:#0d1722}
+html.light .repair{background:linear-gradient(120deg,#fff9ef 0%,#fdf4e7 55%,#fffbf4 100%)}
+html.light .contact{background:linear-gradient(150deg,#eaf1fb,#f8f4ec 72%)}
+html.light .map-slot{background:rgba(23,32,43,.03)}
+html.light .btn-ghost{background:rgba(23,32,43,.02)}
+html.light .mobilebar{background:rgba(247,243,234,.95)}
+html.light .mobilebar .call{background:rgba(23,32,43,.06)}
+html.light .mobilebar .wa{color:#fff}
+html.light .card-img{filter:none}
+html.light .shopcard{box-shadow:0 24px 60px -44px rgba(23,32,43,.45)}
+html.light .why{border-color:var(--line)}
+html.light .deliv{background:#fffdf8}
+html.light ::selection{color:#fff}
+.langsw{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:38px;padding:0 13px;
+  border-radius:999px;border:1px solid var(--line-2);color:var(--text-2);text-decoration:none;
+  font-size:14px;font-weight:700;letter-spacing:.02em}
+.langsw:hover{border-color:var(--blue);color:var(--blue-2);background:var(--blue-soft)}
+@media (max-width:760px){.langsw{height:34px;min-width:38px;padding:0 9px;font-size:13px}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+      Open daily, 7 AM to 10 PM
+    </span>
+    <span class="tb-item addr">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      Abu Hurayra St., opposite Al-Ateeq Mosque
+    </span>
+    <a href="tel:+201006801414" aria-label="Call Command on 01006801414">01006801414</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap hdr">
+    <a class="brand" href="index-en-light.html">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg>
+      </span>
+      <span class="brand-txt">
+        <span class="brand-name">Command</span>
+        <span class="brand-sub">Bookshop · School supplies · Computer repair</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#services">What we sell</a>
+      <a href="#repair">Repair</a>
+      <a href="#visit">Find us & hours</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <a class="langsw" href="index-light.html" data-lang="ar" hreflang="ar">العربية</a>
+    <a class="hdr-cta" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20ask%20about%20something%20you%20stock." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
+      <span>WhatsApp us</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Bookshop · School supplies · Repair workshop</span>
+      <h1>Books and school supplies<em>and computer & laptop repair</em></h1>
+      <p class="lead">Everything for school, work and reading under one roof on Abu Hurayra Street. If your machine is playing up, we run a repair bench for computers and laptops. Delivery is available: order on WhatsApp and send us your address.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20order%20with%20delivery.%0AItems%3A%20%0AName%3A%20%0AAddress%3A%20" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
+          Order on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="tel:+201006801414">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call us
+        </a>
+      </div>
+      <div class="hero-micro">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        Abu Hurayra St., opposite Al-Ateeq Mosque
+      </div>
+    </div>
+
+    <aside class="shopcard">
+      <div class="shopcard-h"><span class="pip"></span> Shop details</div>
+      <ul>
+        <li>
+          <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <div><b>Hours</b><span class="v">Every day, 7 AM to 10 PM</span></div>
+        </li>
+        <li>
+          <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><b>Address</b><span class="v">Abu Hurayra St., opposite Al-Ateeq Mosque</span></div>
+        </li>
+        <li>
+          <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><b>Phone & WhatsApp</b><a class="v" href="tel:+201006801414" dir="ltr">01006801414</a></div>
+        </li>
+        <li>
+          <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5"/><path d="M12 12v9"/></svg></span>
+          <div><b>Delivery</b><span class="v">Available — order and send your address</span></div>
+        </li>
+      </ul>
+      <div class="card-cta">
+        <a class="btn btn-primary btn-block" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20ask%20about%20something%20you%20stock." target="_blank" rel="noopener">Message us on WhatsApp</a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<hr class="divider">
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">01 — What we sell</span>
+      <h2>Four things we do every day</h2>
+      <p>From the book you are reading to the machine you work on. Ask us on WhatsApp before you come and we will tell you what is in stock.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img class="card-img" src="books.jpg" alt="Books on the shelves" width="720" height="540"><div class="card-body">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg></span>
+        <h3>Books</h3>
+        <p>A mixed shelf of books. If you are after a particular title, message us before you come.</p>
+        
+        
+        <a class="more" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20book." target="_blank" rel="noopener">Ask about a book
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </a>
+      </div></article>
+      <article class="card">
+        <img class="card-img" src="notebooks.jpg" alt="A stack of notebooks and exercise books" width="720" height="540"><div class="card-body">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7a3 3 0 0 1 3 3v15H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M9 3v18"/><path d="M12.5 8h2"/></svg></span>
+        <h3>Notebooks & exercise books</h3>
+        <p>Notebooks and exercise books for school and work, in the sizes people use every day.</p>
+        
+        <a class="more" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20notebooks%20and%20exercise%20books." target="_blank" rel="noopener">Ask what is in stock
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </a>
+      </div></article>
+      <article class="card">
+        <img class="card-img" src="stationery.jpg" alt="Pens and desk supplies" width="720" height="540"><div class="card-body">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3.5 20.5 8.5 9 20H4v-5z"/><path d="M13 6 18 11"/></svg></span>
+        <h3>Pens & desk supplies</h3>
+        <p>Pens and everyday desk supplies for school and office.</p>
+        
+        <a class="more" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20pens%20and%20desk%20supplies." target="_blank" rel="noopener">Ask what is in stock
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </a>
+      </div></article>
+      <article class="card">
+        <img class="card-img" src="repair.jpg" alt="Laptop repair on the bench" width="720" height="540"><div class="card-body">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="M12 8v4"/><path d="M10 10h4"/></svg></span>
+        <h3>Device repair</h3>
+        <p>Computers and laptops: we find the fault and fix it in the shop.</p>
+        <a class="more" href="repair-en-light.html">Repair page
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </a>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<section id="repair" style="padding-top:0">
+  <div class="wrap">
+    <div class="repair">
+      <div class="repair-grid">
+        <div>
+          <span class="eyebrow">02 — The repair bench</span>
+          <h2>Computer & laptop repair</h2>
+          <p>If the machine has gone slow, shuts down on its own or has a fault, explain it on WhatsApp or bring it in. We look at it first and tell you what it needs.</p>
+          <ul class="fixlist">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Fault diagnosis and finding the cause</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Screen, keyboard and battery faults</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Cleaning and overheating problems</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Windows, software, drive and RAM upgrades</li>
+          </ul>
+          <div class="cta">
+            <a class="btn btn-primary" href="repair-en-light.html">Repair details</a>
+            <a class="btn btn-ghost" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20repair." target="_blank" rel="noopener">Describe the fault on WhatsApp</a>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 240 190" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="36" y="28" width="168" height="110" rx="10"/>
+            <path d="M22 154h196a6 6 0 0 0 6-6v-4H16v4a6 6 0 0 0 6 6z" opacity=".55"/>
+            <path d="M120 54v34" opacity=".4"/>
+            <path d="M106 68l14 14 14-14" opacity=".4"/>
+            <circle cx="120" cy="112" r="7" opacity=".5"/>
+            <path d="M186 104l24-24" opacity=".95"/>
+            <path d="M194 96l14-14a7 7 0 0 1 10 10l-14 14z" opacity=".95"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">03 — Why Command</span>
+      <h2>One shop that covers all of it</h2>
+    </div>
+    <div class="why">
+      <div>
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/></svg>Everything in one place</h3>
+        <p>Books, school supplies and device repair, so you do not trail round three shops.</p>
+      </div>
+      <div>
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>Open until 10 at night</h3>
+        <p>Every day from 7 AM to 10 PM, Fridays included.</p>
+      </div>
+      <div>
+        <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>Message us on WhatsApp</h3>
+        <p>Ask about an item or describe the fault before you come, and the answer comes back on the same number.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shelves" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">04 — From the shelves</span>
+      <h2>The kind of things we stock</h2>
+      <p>Books, notebooks and desk supplies are our daily trade, and repair is part of the shop now. Stock changes, so it is best to ask before you come.</p>
+    </div>
+    <div class="photos">
+      <figure><img src="books.jpg" alt="Shelves full of books" width="720" height="540"><figcaption>Books on the shelves</figcaption></figure>
+      <figure><img src="notebooks.jpg" alt="A stack of notebooks and exercise books" width="720" height="540"><figcaption>Notebooks & exercise books</figcaption></figure>
+      <figure><img src="stationery.jpg" alt="Pens, a ruler and desk supplies" width="720" height="540"><figcaption>Pens & desk supplies</figcaption></figure>
+    </div>
+    <p class="img-note">These are illustrative photos of the kind of things we work with, not pictures of the shop itself.</p>
+  </div>
+</section>
+
+<section id="delivery" style="padding-top:0">
+  <div class="wrap">
+    <div class="deliv">
+      <figure class="deliv-fig"><img src="delivery.jpg" alt="An order handed over in a paper bag" width="720" height="540"></figure>
+      <div class="deliv-txt">
+        <span class="eyebrow">05 — Delivery</span>
+        <h2>You do not have to come to the shop</h2>
+        <p>Delivery is available. Send us what you need on WhatsApp with your address, and we will confirm stock, price and a delivery time before we put the order together.</p>
+        <ul class="fixlist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Books, notebooks and desk supplies</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Price and timing confirmed on WhatsApp before anything is sent</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Coming from far? Message us first so we know we are in</li>
+        </ul>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20order%20with%20delivery.%0AItems%3A%20%0AName%3A%20%0AAddress%3A%20" target="_blank" rel="noopener">Order delivery on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">06 — Find us & hours</span>
+      <h2>Come and see us</h2>
+      <p>The shop is on Abu Hurayra Street, opposite Al-Ateeq Mosque. Open every day from 7 AM to 10 PM.</p>
+    </div>
+    <div class="visit">
+      <div class="vcard">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+        <h3>Address</h3>
+        <p>Abu Hurayra St., opposite Al-Ateeq Mosque</p>
+        <a class="map-slot" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%A8%D9%88%20%D9%87%D8%B1%D9%8A%D8%B1%D8%A9%20%D8%A3%D9%85%D8%A7%D9%85%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15"/><path d="M15 6v15"/></svg>
+          <span class="ms-txt">Open the location in Google Maps<em>The map opens on the shop address; you pick directions from wherever you are.</em></span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </a>
+        <p class="note">If you cannot find us, call and we will talk you in.</p>
+      </div>
+      <div class="vcard">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
+        <h3>Hours</h3>
+        <div class="hoursbig">7 AM – 10 PM <small>Every day</small></div>
+        <p class="hoursnote">No days off, Fridays included.</p>
+        <p class="note">Coming from far? Call us first on <a href="tel:+201006801414" dir="ltr" style="color:var(--text-2);font-weight:700;text-decoration:none">01006801414</a> so we know we are in.</p>
+        <div class="cta">
+          <a class="btn btn-primary btn-sm" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20ask%20about%20something%20you%20stock." target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">07 — Common questions</span>
+      <h2>Questions and answers</h2>
+    </div>
+    <div class="faq">
+      <details class="q">
+        <summary>Are you open on Friday?</summary>
+        <p>Yes. Every day from 7 AM to 10 PM, Fridays included.</p>
+      </details>
+      <details class="q">
+        <summary>How do I ask about a book or something you do not have?</summary>
+        <p>Message us on WhatsApp and say what you are after, or come in. The WhatsApp number is the phone number: 01006801414.</p>
+      </details>
+      <details class="q">
+        <summary>What do you repair?</summary>
+        <p>Computers and laptops: fault diagnosis, screen, keyboard and battery faults, cleaning and overheating, Windows and software installs, drive and RAM upgrades. Details on <a href="repair-en-light.html" style="color:var(--blue-2)">Repair page</a>.</p>
+      </details>
+      <details class="q">
+        <summary>What should I do before bringing a machine in?</summary>
+        <p>Back up the files that matter, bring the charger with it, and tell us if it has a password.</p>
+      </details>
+      <details class="q">
+        <summary>Do you deliver?</summary>
+        <p>Yes, delivery is available. Send your order on WhatsApp with your address and we will confirm stock, price and a delivery time before we put it together.</p>
+      </details>
+      <details class="q">
+        <summary>Where are the prices?</summary>
+        <p>We do not put prices on the site because they change. Ask on WhatsApp about what you need and we will tell you the price and what is in stock.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Need something? Talk to us</h2>
+      <p>Call or WhatsApp, same number.</p>
+      <a class="phone-big" href="tel:+201006801414">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        01006801414
+      </a>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20ask%20about%20something%20you%20stock." target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn btn-ghost" href="tel:+201006801414">Call us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index-en-light.html">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg>
+          </span>
+          <span class="brand-txt"><span class="brand-name">Command</span><span class="brand-sub">Bookshop · School supplies · Repair</span></span>
+        </a>
+        <p>Abu Hurayra St., opposite Al-Ateeq Mosque. Open every day from 7 AM to 10 PM.</p>
+      </div>
+      <div>
+        <h4>Location</h4>
+        <a href="#services">What we sell</a>
+        <a href="repair-en-light.html">Repair</a>
+        <a href="#visit">Find us & hours</a>
+        <a href="#faq">Questions and answers</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+201006801414" dir="ltr" style="text-align:right">01006801414</a>
+        <a href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20ask%20about%20something%20you%20stock." target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%A8%D9%88%20%D9%87%D8%B1%D9%8A%D8%B1%D8%A9%20%D8%A3%D9%85%D8%A7%D9%85%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82" target="_blank" rel="noopener">Directions</a>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p style="color:var(--muted);font-size:14px;line-height:1.9">Every day<br>7 AM – 10 PM<br>Fridays included</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Command — All rights reserved</span>
+      <a class="tel" href="tel:+201006801414">01006801414</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobilebar">
+  <a class="call" href="tel:+201006801414">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call
+  </a>
+  <a class="wa" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20ask%20about%20something%20you%20stock." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>document.addEventListener("click",function(e){var a=e.target.closest(".langsw");if(a){try{localStorage.setItem("lang",a.dataset.lang)}catch(_){}}});</script>
+</body>
+</html>
