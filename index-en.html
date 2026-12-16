@@ -332,7 +332,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
 .card{padding:0}
 .card-body{padding:26px 22px;display:flex;flex-direction:column;flex:1}
 .card-img{display:block;width:100%;height:162px;object-fit:cover;border-bottom:1px solid var(--line);filter:saturate(.94) contrast(1.02)}
-.img-note{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.7}
+.img-note{margin:20px auto 34px;text-align:center;max-width:70ch}
 .widefig{margin:0 0 clamp(26px,4vw,42px);border:1px solid var(--line);border-radius:var(--r-lg);
   overflow:hidden;background:var(--panel)}
 .widefig img{display:block;width:100%;height:clamp(190px,32vw,330px);object-fit:cover}
@@ -368,6 +368,79 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
   .card-body .more{grid-column:2;margin-top:8px}
 }
 
+/* أقسام الفئات: صورة كبيرة + نص قصير لكل قسم */
+.sect{padding:clamp(40px,5.5vw,76px) 0;border-top:1px solid var(--line)}
+#books.sect{border-top:0;padding-top:clamp(28px,4vw,52px)}
+.sect-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(22px,3.4vw,44px);align-items:center;max-width:1080px;margin-inline:auto}
+.sect.rev .sect-fig{order:2}
+.sect-fig{margin:0;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line-2);
+  background:var(--panel);box-shadow:0 40px 80px -50px rgba(0,0,0,.95),0 2px 0 rgba(255,255,255,.04) inset;
+  aspect-ratio:4/3}
+.sect-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.sect-txt h2{font-size:clamp(25px,3.2vw,36px);margin-top:12px}
+.sect-txt p{color:var(--text-2);margin-top:14px;font-size:16.5px;max-width:44ch;line-height:1.85}
+.sect-cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.sect .fixlist{margin-top:18px}
+@media(max-width:880px){
+  .sect-grid{grid-template-columns:1fr;gap:20px}
+  .sect.rev .sect-fig{order:0}
+  .sect-fig{aspect-ratio:16/10}
+  .sect{padding:34px 0}
+  .sect-txt p{font-size:16px;line-height:1.8;max-width:none}
+  .sect-cta{margin-top:20px}
+  .sect-cta .btn{flex:1 1 auto;justify-content:center}
+}
+
+/* ---------- العمق ---------- */
+.cards{perspective:1500px}
+.card{box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 1px 2px rgba(8,16,32,.20),
+  0 8px 18px -6px rgba(8,16,32,.30),0 28px 50px -24px rgba(8,16,32,.50);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .18s,background .18s}
+@media (hover:hover){
+  .card:hover{transform:translateY(-7px) rotateX(2.4deg) rotateY(-1.8deg);
+    box-shadow:0 1px 0 rgba(255,255,255,.10) inset,0 2px 4px rgba(8,16,32,.22),
+    0 18px 30px -10px rgba(8,16,32,.34),0 44px 74px -30px rgba(8,16,32,.55)}
+}
+.card-img{width:calc(100% - 26px);margin:13px 13px 0;border-radius:12px;height:148px;
+  box-shadow:0 16px 26px -18px rgba(8,16,32,.65),0 4px 10px -6px rgba(8,16,32,.45)}
+.btn-primary{background:linear-gradient(180deg,#5aa2ff,#1f5fd0);border:1px solid #1a51b8;
+  box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 -2px 0 rgba(0,0,0,.20) inset,
+  0 5px 0 -1px #16459b,0 16px 26px -12px rgba(22,69,155,.85);
+  transition:transform .12s ease,box-shadow .12s ease}
+.btn-primary:hover{background:linear-gradient(180deg,#69adff,#2568d8)}
+.btn-primary:active{transform:translateY(4px);
+  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 1px 0 -1px #16459b,0 8px 14px -10px rgba(22,69,155,.7)}
+.btn-ghost{box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 3px 8px -4px rgba(8,16,32,.35)}
+.btn-ghost:active{transform:translateY(2px)}
+.hero-grid{perspective:1700px}
+.shopcard{position:relative;transform:rotateY(-3.5deg) rotateX(2deg);
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 10px 22px -10px rgba(0,0,0,.4),
+  0 44px 80px -34px rgba(0,0,0,.62)}
+.shopcard::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-2;
+  background:linear-gradient(180deg,rgba(120,170,255,.14),rgba(120,170,255,.04));
+  transform:translate(-16px,18px) scale(.975)}
+.shopcard .depth2{position:absolute;inset:0;border-radius:inherit;z-index:-3;
+  background:linear-gradient(180deg,rgba(120,170,255,.10),rgba(120,170,255,.02));
+  transform:translate(-32px,36px) scale(.95)}
+.shopcard::after{content:"";position:absolute;inset-inline:6%;bottom:-30px;height:52px;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(0,0,0,.42),transparent 72%);filter:blur(12px);z-index:-1}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.28)}
+.contact{box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 30px 60px -34px rgba(0,0,0,.6)}
+.deliv{box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 26px 54px -30px rgba(0,0,0,.55)}
+.repair{box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 26px 54px -30px rgba(0,0,0,.55)}
+.why{box-shadow:0 18px 40px -30px rgba(0,0,0,.6)}
+@media (max-width:760px){
+  .card-img{width:100%;margin:0;border-radius:0;height:180px;box-shadow:none}
+  .shopcard{transform:none;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 18px 34px -22px rgba(0,0,0,.5)}
+  .shopcard::after{display:none}
+}
+
+.langsw{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:38px;padding:0 13px;
+  border-radius:999px;border:1px solid var(--line-2);color:var(--text-2);text-decoration:none;
+  font-size:14px;font-weight:700;letter-spacing:.02em}
+.langsw:hover{border-color:var(--blue);color:var(--blue-2);background:var(--blue-soft)}
+@media (max-width:760px){.langsw{height:34px;min-width:38px;padding:0 9px;font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -399,7 +472,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
       </span>
     </a>
     <nav class="main" aria-label="Main navigation">
-      <a href="#services">What we sell</a>
+      <a href="#books">What we sell</a>
       <a href="#repair">Repair</a>
       <a href="#visit">Find us & hours</a>
       <a href="#faq">FAQs</a>
@@ -436,7 +509,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
       </div>
     </div>
 
-    <aside class="shopcard">
+    <aside class="shopcard"><span class="depth2" aria-hidden="true"></span>
       <div class="shopcard-h"><span class="pip"></span> Shop details</div>
       <ul>
         <li>
@@ -465,131 +538,80 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
 
 <hr class="divider">
 
-<section id="services">
+<section id="books" class="sect">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">01 — What we sell</span>
-      <h2>Four things we do every day</h2>
-      <p>From the book you are reading to the machine you work on. Ask us on WhatsApp before you come and we will tell you what is in stock.</p>
+    <div class="sect-grid">
+      <figure class="sect-fig"><img src="books.jpg" alt="Books on the shelves" width="720" height="540"></figure>
+      <div class="sect-txt">
+        <span class="eyebrow">01 — Books</span>
+        <h2>Books</h2>
+        <p>A range of books on the shelves. If you are after a particular title, message us before you come and we will tell you whether it is in.</p>
+        <div class="sect-cta">
+          <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20book." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg><span>Ask about a book on WhatsApp</span></a>
+        </div>
+      </div>
     </div>
-    <div class="cards">
-      <article class="card">
-        <img class="card-img" src="books.jpg" alt="Books on the shelves" width="720" height="540"><div class="card-body">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg></span>
-        <h3>Books</h3>
-        <p>A mixed shelf of books. If you are after a particular title, message us before you come.</p>
-        
-        
-        <a class="more" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20book." target="_blank" rel="noopener">Ask about a book
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
-        </a>
-      </div></article>
-      <article class="card">
-        <img class="card-img" src="notebooks.jpg" alt="A stack of notebooks and exercise books" width="720" height="540"><div class="card-body">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7a3 3 0 0 1 3 3v15H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M9 3v18"/><path d="M12.5 8h2"/></svg></span>
-        <h3>Notebooks & exercise books</h3>
+  </div>
+</section>
+
+<section id="notebooks" class="sect rev">
+  <div class="wrap">
+    <div class="sect-grid">
+      <figure class="sect-fig"><img src="notebooks.jpg" alt="A stack of notebooks and exercise books" width="720" height="540" loading="lazy"></figure>
+      <div class="sect-txt">
+        <span class="eyebrow">02 — Notebooks & exercise books</span>
+        <h2>Notebooks & exercise books</h2>
         <p>Notebooks and exercise books for school and work, in the sizes people use every day.</p>
         
-        <a class="more" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20notebooks%20and%20exercise%20books." target="_blank" rel="noopener">Ask what is in stock
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
-        </a>
-      </div></article>
-      <article class="card">
-        <img class="card-img" src="stationery.jpg" alt="Pens and desk supplies" width="720" height="540"><div class="card-body">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3.5 20.5 8.5 9 20H4v-5z"/><path d="M13 6 18 11"/></svg></span>
-        <h3>Pens & desk supplies</h3>
+        <div class="sect-cta">
+          <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20notebooks%20and%20exercise%20books." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg><span>Ask about notebooks on WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stationery" class="sect">
+  <div class="wrap">
+    <div class="sect-grid">
+      <figure class="sect-fig"><img src="stationery.jpg" alt="Pens and desk supplies" width="720" height="540" loading="lazy"></figure>
+      <div class="sect-txt">
+        <span class="eyebrow">03 — Pens & desk supplies</span>
+        <h2>Pens & desk supplies</h2>
         <p>Pens and everyday desk supplies for school and office.</p>
         
-        <a class="more" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20pens%20and%20desk%20supplies." target="_blank" rel="noopener">Ask what is in stock
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
-        </a>
-      </div></article>
-      <article class="card">
-        <img class="card-img" src="repair.jpg" alt="Laptop repair on the bench" width="720" height="540"><div class="card-body">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="M12 8v4"/><path d="M10 10h4"/></svg></span>
-        <h3>Device repair</h3>
-        <p>Computers and laptops: we find the fault and fix it in the shop.</p>
-        <a class="more" href="repair-en.html">Repair page
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
-        </a>
-      </div></article>
-    </div>
-  </div>
-</section>
-
-<section id="repair" style="padding-top:0">
-  <div class="wrap">
-    <div class="repair">
-      <div class="repair-grid">
-        <div>
-          <span class="eyebrow">02 — The repair bench</span>
-          <h2>Computer & laptop repair</h2>
-          <p>If the machine has gone slow, shuts down on its own or has a fault, explain it on WhatsApp or bring it in. We look at it first and tell you what it needs.</p>
-          <ul class="fixlist">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Fault diagnosis and finding the cause</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Screen, keyboard and battery faults</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Cleaning and overheating problems</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Windows, software, drive and RAM upgrades</li>
-          </ul>
-          <div class="cta">
-            <a class="btn btn-primary" href="repair-en.html">Repair details</a>
-            <a class="btn btn-ghost" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20repair." target="_blank" rel="noopener">Describe the fault on WhatsApp</a>
-          </div>
-        </div>
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 240 190" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="36" y="28" width="168" height="110" rx="10"/>
-            <path d="M22 154h196a6 6 0 0 0 6-6v-4H16v4a6 6 0 0 0 6 6z" opacity=".55"/>
-            <path d="M120 54v34" opacity=".4"/>
-            <path d="M106 68l14 14 14-14" opacity=".4"/>
-            <circle cx="120" cy="112" r="7" opacity=".5"/>
-            <path d="M186 104l24-24" opacity=".95"/>
-            <path d="M194 96l14-14a7 7 0 0 1 10 10l-14 14z" opacity=".95"/>
-          </svg>
+        <div class="sect-cta">
+          <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20pens%20and%20desk%20supplies." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg><span>Ask about supplies on WhatsApp</span></a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="why" style="padding-top:0">
+<section id="repair" class="sect rev">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">03 — Why Command</span>
-      <h2>One shop that covers all of it</h2>
-    </div>
-    <div class="why">
-      <div>
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/></svg>Everything in one place</h3>
-        <p>Books, school supplies and device repair, so you do not trail round three shops.</p>
-      </div>
-      <div>
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>Open until 10 at night</h3>
-        <p>Every day from 7 AM to 10 PM, Fridays included.</p>
-      </div>
-      <div>
-        <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>Message us on WhatsApp</h3>
-        <p>Ask about an item or describe the fault before you come, and the answer comes back on the same number.</p>
+    <div class="sect-grid">
+      <figure class="sect-fig"><img src="repair.jpg" alt="Laptop repair on the bench" width="720" height="540" loading="lazy"></figure>
+      <div class="sect-txt">
+        <span class="eyebrow">04 — Computer & laptop repair</span>
+        <h2>Computer & laptop repair</h2>
+        <p>If the machine has gone slow, shuts itself off, or has a fault, we look at it in the workshop and tell you what it needs before any work starts.</p>
+        <ul class="fixlist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Fault diagnosis and finding the cause</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Screen, keyboard and battery faults</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Cleaning and overheating problems</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Windows, software, drive and RAM upgrades</li>
+        </ul>
+        <div class="sect-cta">
+          <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%2C%20I%20have%20a%20device%20that%20needs%20repair.%0ADevice%3A%20%0AProblem%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg><span>Describe the fault on WhatsApp</span></a>
+          <a class="btn btn-ghost" href="repair-en.html">Repair page</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="shelves" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">04 — From the shelves</span>
-      <h2>The kind of things we stock</h2>
-      <p>Books, notebooks and desk supplies are our daily trade, and repair is part of the shop now. Stock changes, so it is best to ask before you come.</p>
-    </div>
-    <div class="photos">
-      <figure><img src="books.jpg" alt="Shelves full of books" width="720" height="540"><figcaption>Books on the shelves</figcaption></figure>
-      <figure><img src="notebooks.jpg" alt="A stack of notebooks and exercise books" width="720" height="540"><figcaption>Notebooks & exercise books</figcaption></figure>
-      <figure><img src="stationery.jpg" alt="Pens, a ruler and desk supplies" width="720" height="540"><figcaption>Pens & desk supplies</figcaption></figure>
-    </div>
-    <p class="img-note">These are illustrative photos of the kind of things we work with, not pictures of the shop itself.</p>
-  </div>
-</section>
+<div class="wrap"><p class="img-note" style="margin-top:0">These are illustrative photos of the kind of things we work with, not pictures of the shop itself.</p></div>
 
 <section id="delivery" style="padding-top:0">
   <div class="wrap">
@@ -715,7 +737,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
       </div>
       <div>
         <h4>Location</h4>
-        <a href="#services">What we sell</a>
+        <a href="#books">What we sell</a>
         <a href="repair-en.html">Repair</a>
         <a href="#visit">Find us & hours</a>
         <a href="#faq">Questions and answers</a>
