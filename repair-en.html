@@ -332,7 +332,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
 .card{padding:0}
 .card-body{padding:26px 22px;display:flex;flex-direction:column;flex:1}
 .card-img{display:block;width:100%;height:162px;object-fit:cover;border-bottom:1px solid var(--line);filter:saturate(.94) contrast(1.02)}
-.img-note{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.7}
+.img-note{margin:20px auto 34px;text-align:center;max-width:70ch}
 .widefig{margin:0 0 clamp(26px,4vw,42px);border:1px solid var(--line);border-radius:var(--r-lg);
   overflow:hidden;background:var(--panel)}
 .widefig img{display:block;width:100%;height:clamp(190px,32vw,330px);object-fit:cover}
@@ -367,6 +367,79 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
   .card-body p{grid-column:2}
   .card-body .more{grid-column:2;margin-top:8px}
 }
+
+/* أقسام الفئات: صورة كبيرة + نص قصير لكل قسم */
+.sect{padding:clamp(40px,5.5vw,76px) 0;border-top:1px solid var(--line)}
+#books.sect{border-top:0;padding-top:clamp(28px,4vw,52px)}
+.sect-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(22px,3.4vw,44px);align-items:center;max-width:1080px;margin-inline:auto}
+.sect.rev .sect-fig{order:2}
+.sect-fig{margin:0;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line-2);
+  background:var(--panel);box-shadow:0 40px 80px -50px rgba(0,0,0,.95),0 2px 0 rgba(255,255,255,.04) inset;
+  aspect-ratio:4/3}
+.sect-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.sect-txt h2{font-size:clamp(25px,3.2vw,36px);margin-top:12px}
+.sect-txt p{color:var(--text-2);margin-top:14px;font-size:16.5px;max-width:44ch;line-height:1.85}
+.sect-cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.sect .fixlist{margin-top:18px}
+@media(max-width:880px){
+  .sect-grid{grid-template-columns:1fr;gap:20px}
+  .sect.rev .sect-fig{order:0}
+  .sect-fig{aspect-ratio:16/10}
+  .sect{padding:34px 0}
+  .sect-txt p{font-size:16px;line-height:1.8;max-width:none}
+  .sect-cta{margin-top:20px}
+  .sect-cta .btn{flex:1 1 auto;justify-content:center}
+}
+
+/* ---------- العمق ---------- */
+.cards{perspective:1500px}
+.card{box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 1px 2px rgba(8,16,32,.20),
+  0 8px 18px -6px rgba(8,16,32,.30),0 28px 50px -24px rgba(8,16,32,.50);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .18s,background .18s}
+@media (hover:hover){
+  .card:hover{transform:translateY(-7px) rotateX(2.4deg) rotateY(-1.8deg);
+    box-shadow:0 1px 0 rgba(255,255,255,.10) inset,0 2px 4px rgba(8,16,32,.22),
+    0 18px 30px -10px rgba(8,16,32,.34),0 44px 74px -30px rgba(8,16,32,.55)}
+}
+.card-img{width:calc(100% - 26px);margin:13px 13px 0;border-radius:12px;height:148px;
+  box-shadow:0 16px 26px -18px rgba(8,16,32,.65),0 4px 10px -6px rgba(8,16,32,.45)}
+.btn-primary{background:linear-gradient(180deg,#5aa2ff,#1f5fd0);border:1px solid #1a51b8;
+  box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 -2px 0 rgba(0,0,0,.20) inset,
+  0 5px 0 -1px #16459b,0 16px 26px -12px rgba(22,69,155,.85);
+  transition:transform .12s ease,box-shadow .12s ease}
+.btn-primary:hover{background:linear-gradient(180deg,#69adff,#2568d8)}
+.btn-primary:active{transform:translateY(4px);
+  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 1px 0 -1px #16459b,0 8px 14px -10px rgba(22,69,155,.7)}
+.btn-ghost{box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 3px 8px -4px rgba(8,16,32,.35)}
+.btn-ghost:active{transform:translateY(2px)}
+.hero-grid{perspective:1700px}
+.shopcard{position:relative;transform:rotateY(-3.5deg) rotateX(2deg);
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 10px 22px -10px rgba(0,0,0,.4),
+  0 44px 80px -34px rgba(0,0,0,.62)}
+.shopcard::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-2;
+  background:linear-gradient(180deg,rgba(120,170,255,.14),rgba(120,170,255,.04));
+  transform:translate(-16px,18px) scale(.975)}
+.shopcard .depth2{position:absolute;inset:0;border-radius:inherit;z-index:-3;
+  background:linear-gradient(180deg,rgba(120,170,255,.10),rgba(120,170,255,.02));
+  transform:translate(-32px,36px) scale(.95)}
+.shopcard::after{content:"";position:absolute;inset-inline:6%;bottom:-30px;height:52px;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(0,0,0,.42),transparent 72%);filter:blur(12px);z-index:-1}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.28)}
+.contact{box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 30px 60px -34px rgba(0,0,0,.6)}
+.deliv{box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 26px 54px -30px rgba(0,0,0,.55)}
+.repair{box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 26px 54px -30px rgba(0,0,0,.55)}
+.why{box-shadow:0 18px 40px -30px rgba(0,0,0,.6)}
+@media (max-width:760px){
+  .card-img{width:100%;margin:0;border-radius:0;height:180px;box-shadow:none}
+  .shopcard{transform:none;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 18px 34px -22px rgba(0,0,0,.5)}
+  .shopcard::after{display:none}
+}
+
+.langsw{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:38px;padding:0 13px;
+  border-radius:999px;border:1px solid var(--line-2);color:var(--text-2);text-decoration:none;
+  font-size:14px;font-weight:700;letter-spacing:.02em}
+.langsw:hover{border-color:var(--blue);color:var(--blue-2);background:var(--blue-soft)}
+@media (max-width:760px){.langsw{height:34px;min-width:38px;padding:0 9px;font-size:13px}}
 
 </style>
 </head>
@@ -404,7 +477,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
       <a href="#fixes" aria-current="page">Repair</a>
       <a href="#visit">Find us & hours</a>
     </nav>
-    <a class="langsw" href="index-en.html" data-lang="ar" hreflang="ar">العربية</a>
+    <a class="langsw" href="repair-en.html" data-lang="ar" hreflang="ar">العربية</a>
     <a class="hdr-cta" href="https://wa.me/201006801414?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20repair." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 6.9 12.6l-.3.5.8 2.8-2.9-.8-.5.3A8.2 8.2 0 1 1 12 3.8zm-3.2 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.2-.1-1.1-.4-2-1.3-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
       <span>WhatsApp us</span>
