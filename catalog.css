@@ -1,0 +1,49 @@
+/* Additional styles for the local catalogue preview. Existing site tokens and the 3D theme stay in charge. */
+.catalog-entry{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 16px;border:1px solid rgba(231,206,145,.3);border-radius:999px;color:var(--text);text-decoration:none;font-weight:700;font-size:14px;background:rgba(10,33,24,.64)}
+.catalog-entry:hover{border-color:var(--blue-2);background:rgba(218,190,120,.08)}
+.catalog-hero{padding:clamp(42px,6vw,78px) 0 30px}
+.catalog-hero .wrap{max-width:1040px}
+.catalog-hero h1{max-width:18ch}
+.catalog-hero p{max-width:66ch;margin-top:14px;color:var(--text-2);font-size:17px}
+.category-jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.category-jump a{display:inline-flex;align-items:center;padding:8px 14px;border:1px solid rgba(231,206,145,.25);border-radius:999px;text-decoration:none;color:var(--text-2);font-size:14px;background:rgba(8,28,19,.65)}
+.category-jump a:hover{border-color:var(--blue-2);color:var(--text)}
+.catalog-section{padding:clamp(32px,5vw,58px) 0;border-top:1px solid var(--line);scroll-margin-top:88px}
+.catalog-section .sec-head{margin-bottom:22px}
+.catalog-section .sec-head h2{margin-top:10px}
+.catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.catalog-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;padding:10px;border:1px solid rgba(224,197,130,.16);border-radius:18px;background:linear-gradient(150deg,rgba(16,43,30,.96),rgba(8,28,19,.97));box-shadow:0 1px 0 rgba(255,255,255,.055) inset,0 14px 30px -20px rgba(0,0,0,.68);transition:transform .2s,border-color .2s}
+.catalog-card:hover{transform:translateY(-3px);border-color:rgba(231,206,145,.34)}
+.catalog-art{height:164px;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(231,206,145,.2);border-radius:13px;background:radial-gradient(ellipse at 50% 38%,rgba(46,94,64,.52),transparent 72%),linear-gradient(145deg,#102d20,#091c14)}
+.catalog-art img{width:100%;height:100%;padding:10px;object-fit:contain;filter:none}
+.catalog-card h3{font-size:17px;line-height:1.45;margin:13px 4px 4px}
+.catalog-card p{flex:1;color:var(--text-2);font-size:14px;line-height:1.65;margin:0 4px 12px}
+.catalog-card .catalog-link{align-self:flex-start;margin:0 4px 4px;text-decoration:none;color:var(--blue-2);font-size:13.5px;font-weight:700}
+.catalog-card .catalog-link:hover{text-decoration:underline}
+.catalog-price{align-self:flex-start;margin:0 4px 11px;padding:3px 10px;border:1px solid rgba(231,206,145,.25);border-radius:999px;color:var(--blue-2);font-size:12px;font-weight:700}
+.catalog-callout{margin-top:38px;padding:20px 22px;border:1px solid rgba(231,206,145,.2);border-radius:18px;background:linear-gradient(145deg,rgba(19,54,37,.75),rgba(8,28,19,.86))}
+.catalog-callout h2{font-size:22px;margin:0 0 8px}
+.catalog-callout p{color:var(--text-2);font-size:15px;line-height:1.7}
+.catalog-callout a{display:inline-flex;margin-top:13px}
+@media(max-width:960px){.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){
+ .catalog-hero{padding-top:34px}
+ .catalog-hero h1{font-size:clamp(29px,8.4vw,38px)}
+ .catalog-hero p{font-size:15.5px}
+ .category-jump{gap:7px;margin-top:18px}
+ .category-jump a{font-size:12.5px;padding:7px 10px}
+ .catalog-section{padding:32px 0}
+ .catalog-section .sec-head{margin-bottom:16px}
+ .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .catalog-card{padding:7px;border-radius:15px}
+ .catalog-art{height:118px;border-radius:11px}
+ .catalog-art img{padding:6px}
+ .catalog-card h3{font-size:15px;margin:10px 3px 4px}
+ .catalog-card p{font-size:12.5px;line-height:1.55;margin:0 3px 9px}
+ .catalog-card .catalog-link{font-size:12px;margin:0 3px 4px}
+ .catalog-price{font-size:11px;margin:0 3px 9px;padding:3px 8px}
+ .catalog-callout{padding:16px;margin-top:24px}
+ .catalog-callout h2{font-size:19px}
+ #paper .catalog-card:last-child{grid-column:1/-1;width:calc((100% - 10px)/2);justify-self:center}
+}
+@media(prefers-reduced-motion:reduce){.catalog-card{transition:none}}
