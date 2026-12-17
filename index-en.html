@@ -576,6 +576,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Command">
+<link rel="stylesheet" href="3d-preview.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -626,6 +627,11 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
     <div>
       <span class="eyebrow">Bookshop · School supplies · Repair workshop</span>
       <h1>Books and school supplies<em>and computer & laptop repair</em></h1>
+      <div class="product-stage stationery-stage" aria-hidden="true">
+        <img class="product-render notebook-render" src="assets/renders/notebooks.webp" alt="" width="1150" height="888" fetchpriority="high">
+        <img class="product-render pens-render" src="assets/renders/pens.webp" alt="" width="830" height="1150" fetchpriority="high">
+        <img class="product-render lunchbox-render" src="assets/renders/lunchbox-bottle.webp" alt="" width="1150" height="928" fetchpriority="high">
+      </div>
       <p class="lead">Everything for school, work and reading under one roof on Abu Hurayra Street. If your machine is playing up, we run a repair bench for computers and laptops. Delivery is available: order on WhatsApp and send us your address.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://wa.me/201006801414?text=Hello%20Command%2C%20I%20would%20like%20to%20order%20with%20delivery.%0AItems%3A%20%0AName%3A%20%0AAddress%3A%20" target="_blank" rel="noopener">
@@ -708,7 +714,7 @@ footer.site{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 28px
 <section id="stationery" class="sect">
   <div class="wrap">
     <div class="sect-grid">
-      <figure class="sect-fig"><img src="stationery.jpg" alt="Pens and desk supplies" width="720" height="540" loading="lazy"></figure>
+      <figure class="sect-fig render-fig"><img src="assets/renders/stationery-smalls.webp" alt="Desk supplies" width="1150" height="910" loading="lazy"></figure>
       <div class="sect-txt">
         <span class="eyebrow">03 — Pens & desk supplies</span>
         <h2>Pens & desk supplies</h2>
