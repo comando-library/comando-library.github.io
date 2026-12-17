@@ -1,7 +1,7 @@
 {
  "name": "Command — bookshop, school supplies & repair",
  "short_name": "Command",
- "description": "Bookshop, school supplies and computer repair on Abu Hurayra St., opposite Al-Ateeq Mosque. Open daily 7 AM to 10 PM. Delivery available.",
+ "description": "Bookshop, school supplies and computer repair on Abu Hurayra St., opposite Al-Ateeq Mosque. Open Saturday–Thursday, 7 AM to 10 PM. Friday after Asr, sometimes closed. Delivery available.",
  "lang": "en",
  "dir": "ltr",
  "start_url": "./index-en.html",
