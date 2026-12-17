@@ -1,6 +1,12 @@
 /* Additional styles for the local catalogue preview. Existing site tokens and the 3D theme stay in charge. */
 .catalog-entry{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 16px;border:1px solid rgba(231,206,145,.3);border-radius:999px;color:var(--text);text-decoration:none;font-weight:700;font-size:14px;background:rgba(10,33,24,.64)}
 .catalog-entry:hover{border-color:var(--blue-2);background:rgba(218,190,120,.08)}
+.foot-current{display:block;color:var(--text-2);font-weight:700;padding:4px 0}
+.foot-grid{align-items:start}
+.foot-grid>div:not(.foot-brand){min-width:0;text-align:right}
+.foot-grid>div:not(.foot-brand) h4,.foot-grid>div:not(.foot-brand) a,.foot-grid>div:not(.foot-brand) p{width:100%;text-align:right}
+.catalog-index-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.catalog-index-card .catalog-link{margin-top:auto}
 .catalog-hero{padding:clamp(42px,6vw,78px) 0 30px}
 .catalog-hero .wrap{max-width:1040px}
 .catalog-hero h1{max-width:18ch}
@@ -21,11 +27,11 @@
 .catalog-card .catalog-link{align-self:flex-start;margin:0 4px 4px;text-decoration:none;color:var(--blue-2);font-size:13.5px;font-weight:700}
 .catalog-card .catalog-link:hover{text-decoration:underline}
 .catalog-price{align-self:flex-start;margin:0 4px 11px;padding:3px 10px;border:1px solid rgba(231,206,145,.25);border-radius:999px;color:var(--blue-2);font-size:12px;font-weight:700}
-.catalog-callout{margin-top:38px;padding:20px 22px;border:1px solid rgba(231,206,145,.2);border-radius:18px;background:linear-gradient(145deg,rgba(19,54,37,.75),rgba(8,28,19,.86))}
+.catalog-callout{max-width:760px;margin:38px auto 0;padding:20px 22px;text-align:center;border:1px solid rgba(231,206,145,.2);border-radius:18px;background:linear-gradient(145deg,rgba(19,54,37,.75),rgba(8,28,19,.86))}
 .catalog-callout h2{font-size:22px;margin:0 0 8px}
 .catalog-callout p{color:var(--text-2);font-size:15px;line-height:1.7}
 .catalog-callout a{display:inline-flex;margin-top:13px}
-@media(max-width:960px){.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:960px){.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.catalog-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
  .catalog-hero{padding-top:34px}
  .catalog-hero h1{font-size:clamp(29px,8.4vw,38px)}
