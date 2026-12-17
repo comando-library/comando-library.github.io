@@ -1,6 +1,6 @@
-/* كوماندو service worker — version ee1b30acd7 */
-const V = 'ee1b30acd7';
-const CORE = ["index.html", "index-en.html", "repair.html", "repair-en.html", "offline.html", "cairo-arabic.woff2", "cairo-latin.woff2", "books.jpg", "notebooks.jpg", "stationery.jpg", "repair.jpg", "delivery.jpg", "og.jpg", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
+/* كوماندو service worker — 3D preview cache version */
+const V = 'ee1b30acd7-3d-preview';
+const CORE = ["index.html", "index-en.html", "repair.html", "repair-en.html", "offline.html", "cairo-arabic.woff2", "cairo-latin.woff2", "books.jpg", "notebooks.jpg", "stationery.jpg", "repair.jpg", "delivery.jpg", "og.jpg", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "3d-preview.css", "assets/renders/notebooks.webp", "assets/renders/pens.webp", "assets/renders/laptop.webp", "assets/renders/stationery-smalls.webp", "assets/renders/lunchbox-bottle.webp"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
