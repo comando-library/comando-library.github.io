@@ -117,3 +117,5 @@
 }
 @media(max-width:360px){.site-shell{padding-inline:8px}.site-sidebar{padding-inline:5px}.side-link{padding-inline:8px}.side-label{font-size:10.5px}.site-content .wrap{padding-inline:7px}.site-content .catalog-card{grid-template-columns:78px minmax(0,1fr);column-gap:8px}}
 @media(prefers-reduced-motion:reduce){.site-sidebar,.side-link,.site-content{animation:none!important;transition:none!important}.side-link:hover,.side-link:focus-visible{transform:none!important}}
+
+.catalog-art.bleed img{object-fit:cover;padding:0}
