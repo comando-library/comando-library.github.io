@@ -186,3 +186,36 @@
   /* rail sticky under the 63px header: rail bottom sits at 171px, so 180 clears it */
   .site-content section,.site-content [id]{scroll-margin-top:180px}
 }
+
+/* ---------- motion pass 1: scroll-driven movement (transform/opacity only) ---------- */
+.motion-on{--sp:0;--doc:0}
+.motion-on body::after{content:"";position:fixed;inset-inline:0;top:0;height:2px;z-index:90;pointer-events:none;
+  transform:scaleX(var(--doc,0));transform-origin:100% 50%;
+  background:linear-gradient(90deg,rgba(227,189,116,.12),var(--blue) 52%,var(--blue-2));opacity:.85}
+
+/* .hero-stage pins --sp:0 in the base sheet; let the scroll value through */
+.motion-on .hero-stage{--sp:inherit}
+
+/* hero: the product layer travels further and shrinks slightly as the copy drifts the other way */
+.motion-on .obj-a{transform:translate3d(0,calc(var(--sp,0) * -78px),0) rotate(calc(-4deg + var(--sp,0) * 3.5deg)) scale(calc(1 - var(--sp,0) * .06))}
+.motion-on .obj-b{transform:translate3d(0,calc(var(--sp,0) * -122px),0) rotate(calc(5deg - var(--sp,0) * 4deg)) scale(calc(1 - var(--sp,0) * .04))}
+.motion-on .obj-c{transform:translate3d(0,calc(var(--sp,0) * -44px),0) rotate(calc(-3deg + var(--sp,0) * 3deg)) scale(calc(1 - var(--sp,0) * .05))}
+.motion-on .stage-glow{opacity:calc(1 - var(--sp,0) * .5);transform:scale(calc(1 + var(--sp,0) * .08))}
+.motion-on .hero-copy{transform:translate3d(0,calc(var(--sp,0) * 30px),0);opacity:calc(1 - var(--sp,0) * .5)}
+.motion-on .hero-v3 h1{transform:translate3d(0,calc(var(--sp,0) * -16px),0)}
+.motion-on .hero-v3 .eyebrow{transform:translate3d(0,calc(var(--sp,0) * 12px),0);opacity:calc(1 - var(--sp,0) * .6)}
+
+/* counter rail fills as the hero is scrolled */
+.motion-on .counter .rail i{inset:0;transform-origin:100% 50%;transform:scaleX(calc(.13 + var(--sp,0) * .87))}
+
+/* sections and cards rise in once */
+.motion-on .rv{opacity:0;transform:translate3d(0,22px,0);
+  transition:opacity .72s cubic-bezier(.22,.72,.2,1),transform .72s cubic-bezier(.22,.72,.2,1);
+  transition-delay:calc(var(--i,0) * 70ms)}
+.motion-on .rv.in{opacity:1;transform:none}
+
+@media(prefers-reduced-motion:reduce){
+  .motion-on body::after{display:none}
+  .motion-on .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .motion-on .hero-copy,.motion-on .hero-v3 h1,.motion-on .hero-v3 .eyebrow{transform:none!important;opacity:1!important}
+}
