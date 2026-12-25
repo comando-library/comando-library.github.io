@@ -170,3 +170,19 @@
   .side-index{display:none}
   .side-hours{display:none}
 }
+
+/* ---------- QA pass 1: repair photo grade, phone hero height, rail edges, anchor offsets ---------- */
+.widefig{position:relative}
+.widefig img{filter:brightness(.52) contrast(1.08) saturate(.34)}
+.widefig::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(6,7,8,.16) 0%,rgba(6,7,8,.4) 55%,rgba(6,7,8,.62) 100%)}
+
+@media(max-width:760px){
+  .product-stage.laptop-stage{max-height:30vh;overflow:hidden}
+  .product-stage.laptop-stage .laptop-render{width:100%;height:auto;max-height:30vh;object-fit:contain;object-position:center top}
+  /* rail wraps instead of scrolling: no chip is ever sliced at the edge */
+  .side-nav{flex-wrap:wrap;overflow:visible;white-space:normal;justify-content:flex-start;gap:6px;padding:4px 8px;scroll-padding-inline:12px}
+  .side-link{flex:0 0 auto;min-height:34px;padding:5px 9px;font-size:10.5px;gap:5px}
+  .side-index{width:18px;height:18px;font-size:7.5px;border-radius:6px}
+  /* rail sticky under the 63px header: rail bottom sits at 171px, so 180 clears it */
+  .site-content section,.site-content [id]{scroll-margin-top:180px}
+}
