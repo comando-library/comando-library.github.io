@@ -10,7 +10,7 @@
   font-style:normal;
   font-weight:400;
   font-display:swap;
-  src:url('amiri-400-arabic.woff2') format('woff2');
+  src:url('amiri-arabic-400.woff2') format('woff2');
   unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
 }
 @font-face{
@@ -451,3 +451,8 @@ footer.site{border-top:1px solid rgba(255,255,255,.08);background:transparent;ma
   .stage-frame{transform:none}
   .btn,.card,.catalog-card{transition:none}
 }
+
+/* ---------- install prompt: keep it off the hero ---------- */
+@media (min-width:761px){#pwaInstall,#pwaInv{display:none!important}}
+@media (max-width:760px){#pwaInv{opacity:0;animation:pwaLate .35s ease 14s forwards}}
+@keyframes pwaLate{to{opacity:1}}
